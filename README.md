@@ -29,6 +29,17 @@ This code grew out of two Korean localization builds. A local check of Fletcher 
 
 Related Workshop releases include [KoreanPrayersFletcher](https://steamcommunity.com/sharedfiles/filedetails/?id=3821354474) and [Simply Extraction Korean](https://steamcommunity.com/sharedfiles/filedetails/?id=3823511840). These are separate projects. No game or mod assets are included here.
 
+The local 1.0.2 patch candidate restored those 26 entries. All 459 English keys passed the second check across seven files. This is file-level verification, not an in-game test or a Workshop publication announcement.
+
+## 한국어 사용법
+
+Python 3.10 이상에서 압축을 풀고 다음 명령을 실행하세요. 원본 모드의 영문 파일과 번역본의 같은 이름 파일을 차례로 지정합니다.
+
+    python check.py en.json ko.json
+    python check.py EN/UI.json KO/UI.json
+
+missing은 누락된 키, placeholder mismatch는 %1 같은 인수의 번호나 개수가 달라졌다는 뜻입니다. 번역 어순이 바뀌거나 한국어 전용 키가 추가된 경우는 허용합니다. 오류는 [Issues](https://github.com/hyeonjune-maker/pz-l10n-check/issues)에 원본 파일 대신 직접 만든 짧은 예제와 함께 제보해 주세요.
+
 ## Reporting a problem
 
 Include the Python version, the command with local paths removed, expected behavior and a minimal invented example. Please omit private logs, full translation files and third-party scripts.
