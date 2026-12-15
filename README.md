@@ -25,11 +25,17 @@ The optional scan checks literal key names with the supplied prefix. It can matc
 
 ## Field test
 
-This code grew out of two Korean localization builds. A local check of Fletcher 0.12.0 against KoreanPrayersFletcher 1.0.1 found 26 missing keys across seven files (18 in IG_UI, 2 in Sandbox and 6 in UI). All 433 shared keys retained their numbered placeholders. A separate reference check found all 32 distinct UI_SEK_ keys from the local Simply Extraction patch in its Korean dictionary.
+[KoreanPrayersFletcher 1.0.2](https://steamcommunity.com/sharedfiles/filedetails/?id=3821354474) shipped on Steam Workshop with **97 new Korean entries** compared with 1.0.1. The checker verified all **530 English keys** across seven Fletcher 0.13.0 JSON files and found no missing keys or numbered placeholder mismatches.
 
-Related Workshop releases include [KoreanPrayersFletcher](https://steamcommunity.com/sharedfiles/filedetails/?id=3821354474) and [Simply Extraction Korean](https://steamcommunity.com/sharedfiles/filedetails/?id=3823511840). These are separate projects. No game or mod assets are included here.
+| Fletcher version | Korean translation | Source keys | Missing keys | Placeholder mismatches |
+| --- | --- | ---: | ---: | ---: |
+| 0.12.0 | 1.0.1 | 459 | 26 | 0 |
+| 0.12.0 | 1.0.2 candidate | 459 | 0 | 0 |
+| 0.13.0 | 1.0.2 release | 530 | 0 | 0 |
 
-The local 1.0.2 patch candidate restored those 26 entries. All 459 English keys passed the second check across seven files. This is file-level verification, not an in-game test or a Workshop publication announcement.
+The first check identified 18 missing keys in `IG_UI.json`, two in `Sandbox.json` and six in `UI.json`. After restoring those 26 entries, the translator added 71 more for Fletcher 0.13.0. These checks cover file contents only. In-game rendering still needs separate testing.
+
+A separate scan of [Simply Extraction Korean](https://steamcommunity.com/sharedfiles/filedetails/?id=3823511840) found all 32 distinct `UI_SEK_` references in the Korean dictionary. Both Workshop releases are separate projects. This repository contains no game or mod assets.
 
 ## 한국어 사용법
 
