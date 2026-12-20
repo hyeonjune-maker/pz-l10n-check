@@ -1,5 +1,8 @@
 # pz-l10n-check
 
+[![CI](https://github.com/hyeonjune-maker/pz-l10n-check/actions/workflows/ci.yml/badge.svg)](https://github.com/hyeonjune-maker/pz-l10n-check/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Check a Project Zomboid Build 42 translation before shipping a mod update. The checker reads two flat UTF-8 JSON dictionaries locally. It reports missing keys and changes to numbered placeholders such as `%1` and `%2`. Word order may change, but repeated placeholders must be preserved. Extra target keys are allowed so a patch can add its own messages.
 
 ## Try it
@@ -49,3 +52,8 @@ missing은 누락된 키, placeholder mismatch는 %1 같은 인수의 번호나 
 ## Reporting a problem
 
 Include the Python version, the command with local paths removed, expected behavior and a minimal invented example. Please omit private logs, full translation files and third-party scripts.
+
+## Related localization work
+
+- [openclaw-windows-ko](https://github.com/hyeonjune-maker/openclaw-windows-ko) — unofficial Korean WinUI localization for the OpenClaw Windows companion app.
+- [Korean localization PR #2568](https://github.com/openclaw/openclaw-windows-node/pull/2568) — open pull request for OpenClaw Windows Companion; not yet merged.
